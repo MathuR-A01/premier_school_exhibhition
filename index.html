@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script>
+        (function() {
+            var deviceWidth = window.innerWidth || document.documentElement.clientWidth || window.screen.width;
+            
+            function adjustViewport() {
+                var minWidth = 1280;
+                var viewportMeta = document.querySelector('meta[name="viewport"]');
+                if (viewportMeta) {
+                    if (deviceWidth < minWidth) {
+                        var scale = deviceWidth / minWidth;
+                        viewportMeta.setAttribute('content', 'width=' + minWidth + ', initial-scale=' + scale + ', minimum-scale=' + scale + ', maximum-scale=' + scale + ', user-scalable=yes');
+                    } else {
+                        viewportMeta.setAttribute('content', 'width=device-width, initial-scale=1.0');
+                    }
+                }
+            }
+            
+            adjustViewport();
+            
+            window.addEventListener('orientationchange', function() {
+                setTimeout(function() {
+                    deviceWidth = window.innerWidth || document.documentElement.clientWidth || window.screen.width;
+                    adjustViewport();
+                }, 200);
+            });
+        })();
+    </script>
+    <title>Premier Schools Exhibition | Discover Top Schools in Gurugram</title>
+    <meta name="description"
+        content="Discover Gurugram's Top 30+ Schools all in one place at the Premier Schools Exhibition. 2–3 August 2025, Apparel House, Sec 44, Gurugram." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header" role="banner">
+        <div class="header-inner">
+
+            <a href="#" class="logo-link" aria-label="Premier Schools Exhibition – Home">
+                <div class="pse-logo" aria-hidden="true">
+                    <div class="pse-logo__topbar">22ND EDITION</div>
+                    <div class="pse-logo__body">
+                        <svg class="pse-logo__shield" viewBox="0 0 34 42" fill="none"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 1L1 8V22C1 31.9 8.3 41.1 17 43.5C25.7 41.1 33 31.9 33 22V8L17 1Z"
+                                fill="#E22329" />
+                            <text x="17" y="29" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="900"
+                                font-size="17" fill="white">K</text>
+                        </svg>
+                        <div class="pse-logo__words">
+                            <span class="pse-logo__premier">Premier</span>
+                            <span class="pse-logo__schools">Schools</span>
+                            <span class="pse-logo__exhibition">Exhibition</span>
+                        </div>
+                    </div>
+                </div>
+            </a>
+
+            <a href="#enquire-form" class="btn-register" id="header-register-btn">
+                <span class="btn-register__arrow" aria-hidden="true">
+                    <svg viewBox="0 0 20 20" fill="none" width="16" height="16">
+                        <path d="M4 16L16 4M16 4H7M16 4V13" stroke="currentColor" stroke-width="2.2"
+                            stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </span>
+                <span>REGISTER NOW</span>
+            </a>
+
+        </div>
+    </header>
+
+    <!-- ===================== MAIN ===================== -->
+    <main id="main-content">
+
+        <!-- ===================== HERO ===================== -->
+        <section class="hero" aria-label="Premier Schools Exhibition – Main Banner">
+
+            <div class="hero-inner">
+
+                <!-- ─── LEFT ─── -->
+                <div class="hero-left" data-animate="fade-up">
+                    <h1 class="hero-heading">
+                        <span class="hero-heading__top">Discover Gurugram's</span>
+                        <span class="hero-heading__main">Top 30+ Schools</span>
+                        <span class="hero-heading__sub">ALL IN ONE PLACE</span>
+                    </h1>
+
+                    <div class="event-badge" role="complementary" aria-label="Event venue and timing">
+                        <div class="event-badge__col">
+                            <strong class="event-badge__title">Apparel House,</strong>
+                            <span class="event-badge__sub">Sec 44, Gurugram</span>
+                        </div>
+                        <div class="event-badge__divider" aria-hidden="true"></div>
+                        <div class="event-badge__col">
+                            <strong class="event-badge__title">2-3 August 2025</strong>
+                            <span class="event-badge__sub">Sat-Sun | 10AM - 6PM</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ─── CENTER: 3-col vertical scroll carousel ─── -->
+                <div class="hero-carousel" aria-hidden="true">
+
+                    <!-- Column 1 — scrolls UP, medium speed -->
+                    <div class="carousel-col">
+                        <div class="carousel-track carousel-track--up">
+                            <div class="pill pill--blue"><img src="assets/hero_child_pink.png" alt="" class="pill__img">
+                            </div>
+                            <div class="pill pill--sand"><img src="assets/hero_child_smile.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--lime"><img src="assets/hero_child_run.png" alt="" class="pill__img">
+                            </div>
+                            <div class="pill pill--teal"><img src="assets/hero_child_books.png" alt=""
+                                    class="pill__img"></div>
+                            <!-- duplicate for seamless loop -->
+                            <div class="pill pill--blue"><img src="assets/hero_child_pink.png" alt="" class="pill__img">
+                            </div>
+                            <div class="pill pill--sand"><img src="assets/hero_child_smile.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--lime"><img src="assets/hero_child_run.png" alt="" class="pill__img">
+                            </div>
+                            <div class="pill pill--teal"><img src="assets/hero_child_books.png" alt=""
+                                    class="pill__img"></div>
+                        </div>
+                    </div>
+
+                    <!-- Column 2 — scrolls UP, slow (offset start) -->
+                    <div class="carousel-col">
+                        <div class="carousel-track carousel-track--up carousel-track--slow carousel-track--offset">
+                            <div class="pill pill--sand"><img src="assets/hero_child_smile.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--purple"><img src="assets/hero_child_bike.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--blue"><img src="assets/hero_child_pink.png" alt="" class="pill__img">
+                            </div>
+                            <div class="pill pill--lime"><img src="assets/hero_child_run.png" alt="" class="pill__img">
+                            </div>
+                            <!-- duplicate -->
+                            <div class="pill pill--sand"><img src="assets/hero_child_smile.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--purple"><img src="assets/hero_child_bike.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--blue"><img src="assets/hero_child_pink.png" alt="" class="pill__img">
+                            </div>
+                            <div class="pill pill--lime"><img src="assets/hero_child_run.png" alt="" class="pill__img">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Column 3 — scrolls UP, fast -->
+                    <div class="carousel-col">
+                        <div class="carousel-track carousel-track--up carousel-track--fast">
+                            <div class="pill pill--purple"><img src="assets/hero_child_bike.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--teal"><img src="assets/hero_child_books.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--sand"><img src="assets/hero_child_smile.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--lime"><img src="assets/hero_child_run.png" alt="" class="pill__img">
+                            </div>
+                            <!-- duplicate -->
+                            <div class="pill pill--purple"><img src="assets/hero_child_bike.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--teal"><img src="assets/hero_child_books.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--sand"><img src="assets/hero_child_smile.png" alt=""
+                                    class="pill__img"></div>
+                            <div class="pill pill--lime"><img src="assets/hero_child_run.png" alt="" class="pill__img">
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- ─── RIGHT: Enquire Now ─── -->
+                <aside class="enquire-card" id="enquire-form" data-animate="fade-up" data-delay="200"
+                    aria-label="Enquire Now form">
+                    <h2 class="enquire-card__title">Enquire Now</h2>
+                    <form id="lead-form" class="lead-form" novalidate>
+
+                        <div class="form-field">
+                            <label for="f-name" class="sr-only">Parent's Name</label>
+                            <input type="text" id="f-name" name="parentName" class="form-input"
+                                placeholder="Parent's Name" required minlength="2" aria-required="true"
+                                autocomplete="name" />
+                            <span class="form-error" id="f-name-err" aria-live="assertive" role="alert"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="f-phone" class="sr-only">Phone number</label>
+                            <input type="tel" id="f-phone" name="phone" class="form-input" placeholder="Phone number"
+                                required pattern="^[6-9]\d{9}$" aria-required="true" autocomplete="tel" />
+                            <span class="form-error" id="f-phone-err" aria-live="assertive" role="alert"></span>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="f-grade" class="sr-only">Which grade are you looking for?</label>
+                            <input type="text" id="f-grade" name="grade" class="form-input"
+                                placeholder="Which grade are you looking for?" required aria-required="true" />
+                            <span class="form-error" id="f-grade-err" aria-live="assertive" role="alert"></span>
+                        </div>
+
+                        <button type="submit" class="btn-submit" id="lead-submit-btn">
+                            <span class="btn-submit__icon" aria-hidden="true">
+                                <svg viewBox="0 0 20 20" fill="none" width="16" height="16">
+                                    <path d="M4 16L16 4M16 4H7M16 4V13" stroke="currentColor" stroke-width="2.2"
+                                        stroke-linecap="round" stroke-linejoin="round" />
+                                </svg>
+                            </span>
+                            <span class="btn-submit__label">SUBMIT</span>
+                        </button>
+
+                    </form>
+
+                    <div class="lead-success" id="lead-success" aria-live="polite" hidden>
+                        <p>✅ Thank you! Our team will contact you shortly.</p>
+                    </div>
+                </aside>
+
+        </section>
+
+        <!-- ===================== BRANDING & PARTICIPATING SCHOOLS ===================== -->
+        <section class="branding-section" data-animate="fade-up" aria-label="Branding stats and participating schools">
+            <div class="branding-container">
+
+                <!-- Laurel Statistics Row -->
+                <div class="stats-grid">
+                    <!-- Stat 1 -->
+                    <div class="stat-card" data-animate="fade-up" data-delay="100">
+                        <img src="assets/wreath_1_parents.png" class="stat-image" alt="Trusted by 1 Million+ Parents">
+                    </div>
+
+                    <!-- Stat 2 -->
+                    <div class="stat-card" data-animate="fade-up" data-delay="200">
+                        <img src="assets/wreath_2_years.png" class="stat-image" alt="22+ Years of Legacy">
+                    </div>
+
+                    <!-- Stat 3 -->
+                    <div class="stat-card" data-animate="fade-up" data-delay="300">
+                        <img src="assets/wreath_3_schools.png" class="stat-image" alt="500+ Participating Schools">
+                    </div>
+
+                    <!-- Stat 4 -->
+                    <div class="stat-card" data-animate="fade-up" data-delay="400">
+                        <img src="assets/wreath_4_cities.png" class="stat-image" alt="17 Cities Across the Globe">
+                    </div>
+                </div>
+
+                <!-- Section Title -->
+                <h2 class="schools-title">Participating Schools</h2>
+
+                <!-- Schools Logo Grid (Two horizontally scrollable rows) -->
+                <div class="schools-scroll-wrapper">
+                    <!-- Row 1 -->
+                    <div class="schools-row-scroll schools-row-scroll--ltr"
+                        aria-label="Participating school logos row 1">
+                        <div class="schools-track schools-track--ltr">
+                            <!-- Unique set -->
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 160 65" class="school-svg-logo"
+                                    aria-label="Harrow International School Bengaluru">
+                                    <rect width="160" height="65" rx="3" fill="#001F3F" />
+                                    <path d="M80 15 C75 15, 73 10, 80 5 C87 10, 85 15, 80 15 Z" fill="#D4AF37" />
+                                    <text x="80" y="32" font-family="Poppins" font-weight="700" font-size="8"
+                                        fill="#fff" text-anchor="middle">HARROW</text>
+                                    <text x="80" y="44" font-family="Poppins" font-weight="500" font-size="5"
+                                        fill="#fff" text-anchor="middle" letter-spacing="1">INTERNATIONAL SCHOOL</text>
+                                    <text x="80" y="52" font-family="Poppins" font-weight="500" font-size="5"
+                                        fill="#fff" text-anchor="middle" letter-spacing="0.5">BENGALURU</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 180 65" class="school-svg-logo"
+                                    aria-label="Shrewsbury International School Bangkok">
+                                    <path d="M15 15 H40 V35 C40 45 27.5 52 27.5 52 C27.5 52 15 45 15 35 V15 Z"
+                                        fill="#0A56A8" stroke="#DBC48F" stroke-width="1.5" />
+                                    <path d="M27.5 15 V52 M15 30 H40" stroke="#DBC48F" stroke-width="1.5" />
+                                    <text x="48" y="25" font-family="Poppins" font-weight="800" font-size="11"
+                                        fill="#0E306A">SHREWSBURY</text>
+                                    <text x="48" y="37" font-family="Poppins" font-weight="600" font-size="9"
+                                        fill="#0E306A" letter-spacing="0.5">INTERNATIONAL</text>
+                                    <text x="48" y="47" font-family="Poppins" font-weight="600" font-size="9"
+                                        fill="#0E306A" letter-spacing="0.5">SCHOOL</text>
+                                    <text x="48" y="56" font-family="Poppins" font-weight="500" font-size="7"
+                                        fill="#D12630" letter-spacing="1.5">BANGKOK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 180 65" class="school-svg-logo"
+                                    aria-label="King's College India Rohtak">
+                                    <circle cx="28" cy="32" r="16" fill="#A92323" />
+                                    <path d="M28 22 L33 28 L28 26 L23 28 L28 22 Z" fill="#E5D09A" />
+                                    <text x="52" y="34" font-family="Poppins" font-weight="700" font-size="12"
+                                        fill="#0E306A">King's College India</text>
+                                    <text x="52" y="48" font-family="Poppins" font-weight="600" font-size="8"
+                                        fill="#777" letter-spacing="1">ROHTAK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo" aria-label="Woodstock School 1854">
+                                    <circle cx="50" cy="30" r="22" fill="none" stroke="#A92323" stroke-width="2" />
+                                    <path
+                                        d="M50 18C46 18 43 21 43 25C43 28 46 29 48 31C45 33 43 35 43 38C43 43 46 45 50 45C54 45 57 43 57 38C57 35 55 33 53 31C55 29 57 28 57 25C57 21 54 18 50 18Z"
+                                        fill="#A92323" />
+                                    <path d="M49 45H51V52H49V45Z" fill="#A92323" />
+                                    <text x="50" y="60" font-family="Poppins" font-weight="700" font-size="7"
+                                        fill="#A92323" text-anchor="middle">WOODSTOCK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo"
+                                    aria-label="The Aga Khan Academy Mombasa">
+                                    <circle cx="50" cy="30" r="22" fill="none" stroke="#007F56" stroke-width="2" />
+                                    <path d="M40 40V26L50 20L60 26V40" stroke="#007F56" stroke-width="2"
+                                        stroke-linejoin="round" fill="none" />
+                                    <path d="M45 40V29L50 26L55 29V40" stroke="#007F56" stroke-width="2"
+                                        stroke-linejoin="round" fill="none" />
+                                    <text x="50" y="60" font-family="Poppins" font-weight="700" font-size="7"
+                                        fill="#007F56" text-anchor="middle">AGA KHAN</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo"
+                                    aria-label="The International School Bangalore">
+                                    <path d="M35 15H65V38C65 48 50 56 50 56C50 56 35 48 35 38V15Z" fill="#122A70"
+                                        stroke="#E5D09A" stroke-width="2" />
+                                    <path d="M50 22V45M40 30H60" stroke="#E5D09A" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <text x="50" y="64" font-family="Poppins" font-weight="800" font-size="8"
+                                        fill="#122A70" text-anchor="middle">TISB</text>
+                                </svg>
+                            </div>
+                            <!-- Duplicate set for seamless loop -->
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 160 65" class="school-svg-logo">
+                                    <rect width="160" height="65" rx="3" fill="#001F3F" />
+                                    <path d="M80 15 C75 15, 73 10, 80 5 C87 10, 85 15, 80 15 Z" fill="#D4AF37" />
+                                    <text x="80" y="32" font-family="Poppins" font-weight="700" font-size="8"
+                                        fill="#fff" text-anchor="middle">HARROW</text>
+                                    <text x="80" y="44" font-family="Poppins" font-weight="500" font-size="5"
+                                        fill="#fff" text-anchor="middle" letter-spacing="1">INTERNATIONAL SCHOOL</text>
+                                    <text x="80" y="52" font-family="Poppins" font-weight="500" font-size="5"
+                                        fill="#fff" text-anchor="middle" letter-spacing="0.5">BENGALURU</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 180 65" class="school-svg-logo">
+                                    <path d="M15 15 H40 V35 C40 45 27.5 52 27.5 52 C27.5 52 15 45 15 35 V15 Z"
+                                        fill="#0A56A8" stroke="#DBC48F" stroke-width="1.5" />
+                                    <path d="M27.5 15 V52 M15 30 H40" stroke="#DBC48F" stroke-width="1.5" />
+                                    <text x="48" y="25" font-family="Poppins" font-weight="800" font-size="11"
+                                        fill="#0E306A">SHREWSBURY</text>
+                                    <text x="48" y="37" font-family="Poppins" font-weight="600" font-size="9"
+                                        fill="#0E306A" letter-spacing="0.5">INTERNATIONAL</text>
+                                    <text x="48" y="47" font-family="Poppins" font-weight="600" font-size="9"
+                                        fill="#0E306A" letter-spacing="0.5">SCHOOL</text>
+                                    <text x="48" y="56" font-family="Poppins" font-weight="500" font-size="7"
+                                        fill="#D12630" letter-spacing="1.5">BANGKOK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 180 65" class="school-svg-logo">
+                                    <circle cx="28" cy="32" r="16" fill="#A92323" />
+                                    <path d="M28 22 L33 28 L28 26 L23 28 L28 22 Z" fill="#E5D09A" />
+                                    <text x="52" y="34" font-family="Poppins" font-weight="700" font-size="12"
+                                        fill="#0E306A">King's College India</text>
+                                    <text x="52" y="48" font-family="Poppins" font-weight="600" font-size="8"
+                                        fill="#777" letter-spacing="1">ROHTAK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo">
+                                    <circle cx="50" cy="30" r="22" fill="none" stroke="#A92323" stroke-width="2" />
+                                    <path
+                                        d="M50 18C46 18 43 21 43 25C43 28 46 29 48 31C45 33 43 35 43 38C43 43 46 45 50 45C54 45 57 43 57 38C57 35 55 33 53 31C55 29 57 28 57 25C57 21 54 18 50 18Z"
+                                        fill="#A92323" />
+                                    <path d="M49 45H51V52H49V45Z" fill="#A92323" />
+                                    <text x="50" y="60" font-family="Poppins" font-weight="700" font-size="7"
+                                        fill="#A92323" text-anchor="middle">WOODSTOCK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo">
+                                    <circle cx="50" cy="30" r="22" fill="none" stroke="#007F56" stroke-width="2" />
+                                    <path d="M40 40V26L50 20L60 26V40" stroke="#007F56" stroke-width="2"
+                                        stroke-linejoin="round" fill="none" />
+                                    <path d="M45 40V29L50 26L55 29V40" stroke="#007F56" stroke-width="2"
+                                        stroke-linejoin="round" fill="none" />
+                                    <text x="50" y="60" font-family="Poppins" font-weight="700" font-size="7"
+                                        fill="#007F56" text-anchor="middle">AGA KHAN</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo">
+                                    <path d="M35 15H65V38C65 48 50 56 50 56C50 56 35 48 35 38V15Z" fill="#122A70"
+                                        stroke="#E5D09A" stroke-width="2" />
+                                    <path d="M50 22V45M40 30H60" stroke="#E5D09A" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <text x="50" y="64" font-family="Poppins" font-weight="800" font-size="8"
+                                        fill="#122A70" text-anchor="middle">TISB</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Row 2 -->
+                    <div class="schools-row-scroll schools-row-scroll--rtl"
+                        aria-label="Participating school logos row 2" style="margin-top: 24px;">
+                        <div class="schools-track schools-track--rtl">
+                            <!-- Unique set -->
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 160 65" class="school-svg-logo"
+                                    aria-label="Harrow International School Bengaluru">
+                                    <rect width="160" height="65" rx="3" fill="#001F3F" />
+                                    <path d="M80 15 C75 15, 73 10, 80 5 C87 10, 85 15, 80 15 Z" fill="#D4AF37" />
+                                    <text x="80" y="32" font-family="Poppins" font-weight="700" font-size="8"
+                                        fill="#fff" text-anchor="middle">HARROW</text>
+                                    <text x="80" y="44" font-family="Poppins" font-weight="500" font-size="5"
+                                        fill="#fff" text-anchor="middle" letter-spacing="1">INTERNATIONAL SCHOOL</text>
+                                    <text x="80" y="52" font-family="Poppins" font-weight="500" font-size="5"
+                                        fill="#fff" text-anchor="middle" letter-spacing="0.5">BENGALURU</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 180 65" class="school-svg-logo"
+                                    aria-label="Shrewsbury International School Bangkok">
+                                    <path d="M15 15 H40 V35 C40 45 27.5 52 27.5 52 C27.5 52 15 45 15 35 V15 Z"
+                                        fill="#0A56A8" stroke="#DBC48F" stroke-width="1.5" />
+                                    <path d="M27.5 15 V52 M15 30 H40" stroke="#DBC48F" stroke-width="1.5" />
+                                    <text x="48" y="25" font-family="Poppins" font-weight="800" font-size="11"
+                                        fill="#0E306A">SHREWSBURY</text>
+                                    <text x="48" y="37" font-family="Poppins" font-weight="600" font-size="9"
+                                        fill="#0E306A" letter-spacing="0.5">INTERNATIONAL</text>
+                                    <text x="48" y="47" font-family="Poppins" font-weight="600" font-size="9"
+                                        fill="#0E306A" letter-spacing="0.5">SCHOOL</text>
+                                    <text x="48" y="56" font-family="Poppins" font-weight="500" font-size="7"
+                                        fill="#D12630" letter-spacing="1.5">BANGKOK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 180 65" class="school-svg-logo"
+                                    aria-label="King's College India Rohtak">
+                                    <circle cx="28" cy="32" r="16" fill="#A92323" />
+                                    <path d="M28 22 L33 28 L28 26 L23 28 L28 22 Z" fill="#E5D09A" />
+                                    <text x="52" y="34" font-family="Poppins" font-weight="700" font-size="12"
+                                        fill="#0E306A">King's College India</text>
+                                    <text x="52" y="48" font-family="Poppins" font-weight="600" font-size="8"
+                                        fill="#777" letter-spacing="1">ROHTAK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo" aria-label="Woodstock School 1854">
+                                    <circle cx="50" cy="30" r="22" fill="none" stroke="#A92323" stroke-width="2" />
+                                    <path
+                                        d="M50 18C46 18 43 21 43 25C43 28 46 29 48 31C45 33 43 35 43 38C43 43 46 45 50 45C54 45 57 43 57 38C57 35 55 33 53 31C55 29 57 28 57 25C57 21 54 18 50 18Z"
+                                        fill="#A92323" />
+                                    <path d="M49 45H51V52H49V45Z" fill="#A92323" />
+                                    <text x="50" y="60" font-family="Poppins" font-weight="700" font-size="7"
+                                        fill="#A92323" text-anchor="middle">WOODSTOCK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo"
+                                    aria-label="The Aga Khan Academy Mombasa">
+                                    <circle cx="50" cy="30" r="22" fill="none" stroke="#007F56" stroke-width="2" />
+                                    <path d="M40 40V26L50 20L60 26V40" stroke="#007F56" stroke-width="2"
+                                        stroke-linejoin="round" fill="none" />
+                                    <path d="M45 40V29L50 26L55 29V40" stroke="#007F56" stroke-width="2"
+                                        stroke-linejoin="round" fill="none" />
+                                    <text x="50" y="60" font-family="Poppins" font-weight="700" font-size="7"
+                                        fill="#007F56" text-anchor="middle">AGA KHAN</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo"
+                                    aria-label="The International School Bangalore">
+                                    <path d="M35 15H65V38C65 48 50 56 50 56C50 56 35 48 35 38V15Z" fill="#122A70"
+                                        stroke="#E5D09A" stroke-width="2" />
+                                    <path d="M50 22V45M40 30H60" stroke="#E5D09A" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <text x="50" y="64" font-family="Poppins" font-weight="800" font-size="8"
+                                        fill="#122A70" text-anchor="middle">TISB</text>
+                                </svg>
+                            </div>
+                            <!-- Duplicate set for seamless loop -->
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 160 65" class="school-svg-logo">
+                                    <rect width="160" height="65" rx="3" fill="#001F3F" />
+                                    <path d="M80 15 C75 15, 73 10, 80 5 C87 10, 85 15, 80 15 Z" fill="#D4AF37" />
+                                    <text x="80" y="32" font-family="Poppins" font-weight="700" font-size="8"
+                                        fill="#fff" text-anchor="middle">HARROW</text>
+                                    <text x="80" y="44" font-family="Poppins" font-weight="500" font-size="5"
+                                        fill="#fff" text-anchor="middle" letter-spacing="1">INTERNATIONAL SCHOOL</text>
+                                    <text x="80" y="52" font-family="Poppins" font-weight="500" font-size="5"
+                                        fill="#fff" text-anchor="middle" letter-spacing="0.5">BENGALURU</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 180 65" class="school-svg-logo">
+                                    <path d="M15 15 H40 V35 C40 45 27.5 52 27.5 52 C27.5 52 15 45 15 35 V15 Z"
+                                        fill="#0A56A8" stroke="#DBC48F" stroke-width="1.5" />
+                                    <path d="M27.5 15 V52 M15 30 H40" stroke="#DBC48F" stroke-width="1.5" />
+                                    <text x="48" y="25" font-family="Poppins" font-weight="800" font-size="11"
+                                        fill="#0E306A">SHREWSBURY</text>
+                                    <text x="48" y="37" font-family="Poppins" font-weight="600" font-size="9"
+                                        fill="#0E306A" letter-spacing="0.5">INTERNATIONAL</text>
+                                    <text x="48" y="47" font-family="Poppins" font-weight="600" font-size="9"
+                                        fill="#0E306A" letter-spacing="0.5">SCHOOL</text>
+                                    <text x="48" y="56" font-family="Poppins" font-weight="500" font-size="7"
+                                        fill="#D12630" letter-spacing="1.5">BANGKOK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 180 65" class="school-svg-logo">
+                                    <circle cx="28" cy="32" r="16" fill="#A92323" />
+                                    <path d="M28 22 L33 28 L28 26 L23 28 L28 22 Z" fill="#E5D09A" />
+                                    <text x="52" y="34" font-family="Poppins" font-weight="700" font-size="12"
+                                        fill="#0E306A">King's College India</text>
+                                    <text x="52" y="48" font-family="Poppins" font-weight="600" font-size="8"
+                                        fill="#777" letter-spacing="1">ROHTAK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo">
+                                    <circle cx="50" cy="30" r="22" fill="none" stroke="#A92323" stroke-width="2" />
+                                    <path
+                                        d="M50 18C46 18 43 21 43 25C43 28 46 29 48 31C45 33 43 35 43 38C43 43 46 45 50 45C54 45 57 43 57 38C57 35 55 33 53 31C55 29 57 28 57 25C57 21 54 18 50 18Z"
+                                        fill="#A92323" />
+                                    <path d="M49 45H51V52H49V45Z" fill="#A92323" />
+                                    <text x="50" y="60" font-family="Poppins" font-weight="700" font-size="7"
+                                        fill="#A92323" text-anchor="middle">WOODSTOCK</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo">
+                                    <circle cx="50" cy="30" r="22" fill="none" stroke="#007F56" stroke-width="2" />
+                                    <path d="M40 40V26L50 20L60 26V40" stroke="#007F56" stroke-width="2"
+                                        stroke-linejoin="round" fill="none" />
+                                    <path d="M45 40V29L50 26L55 29V40" stroke="#007F56" stroke-width="2"
+                                        stroke-linejoin="round" fill="none" />
+                                    <text x="50" y="60" font-family="Poppins" font-weight="700" font-size="7"
+                                        fill="#007F56" text-anchor="middle">AGA KHAN</text>
+                                </svg>
+                            </div>
+                            <div class="school-logo-card">
+                                <svg viewBox="0 0 100 65" class="school-svg-logo">
+                                    <path d="M35 15H65V38C65 48 50 56 50 56C50 56 35 48 35 38V15Z" fill="#122A70"
+                                        stroke="#E5D09A" stroke-width="2" />
+                                    <path d="M50 22V45M40 30H60" stroke="#E5D09A" stroke-width="2"
+                                        stroke-linecap="round" />
+                                    <text x="50" y="64" font-family="Poppins" font-weight="800" font-size="8"
+                                        fill="#122A70" text-anchor="middle">TISB</text>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===================== CHOOSE THE SCHOOL ===================== -->
+        <section class="choose-section" data-animate="fade-up" aria-label="School categories selector">
+            <div class="choose-container">
+                <h2 class="choose-title">Choose the School That Fits You Best</h2>
+
+                <div class="choose-grid">
+                    <!-- Card 1 -->
+                    <div class="choose-card" data-animate="fade-up" data-delay="150">
+                        <div class="choose-card__bg-wrap">
+                            <img src="assets/choose_preschool.png" alt="" class="choose-card__bg" loading="lazy">
+                        </div>
+                        <div class="choose-card__overlay"></div>
+                        <div class="choose-card__content">
+                            <h3 class="choose-card__title">Pre-Schools & Early Learning Centres</h3>
+                            <p class="choose-card__desc">Nurturing foundational skills for toddlers and pre-primary
+                                children.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="choose-card" data-animate="fade-up" data-delay="300">
+                        <div class="choose-card__bg-wrap">
+                            <img src="assets/choose_cbse.png" alt="" class="choose-card__bg" loading="lazy">
+                        </div>
+                        <div class="choose-card__overlay"></div>
+                        <div class="choose-card__content">
+                            <h3 class="choose-card__title">K–12 CBSE Day Schools</h3>
+                            <p class="choose-card__desc">Reputed schools offering complete schooling from Kindergarten
+                                to Grade 12.</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="choose-card" data-animate="fade-up" data-delay="450">
+                        <div class="choose-card__bg-wrap">
+                            <img src="assets/choose_heritage.png" alt="" class="choose-card__bg" loading="lazy">
+                        </div>
+                        <div class="choose-card__overlay"></div>
+                        <div class="choose-card__content">
+                            <h3 class="choose-card__title">Heritage to New-Age Schools</h3>
+                            <p class="choose-card__desc">Time-tested schools to innovative pedagogy, tech enabled,
+                                future-ready schools</p>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="choose-card" data-animate="fade-up" data-delay="600">
+                        <div class="choose-card__bg-wrap">
+                            <img src="assets/choose_intl.png" alt="" class="choose-card__bg" loading="lazy">
+                        </div>
+                        <div class="choose-card__overlay"></div>
+                        <div class="choose-card__content">
+                            <h3 class="choose-card__title">International Curriculum Schools</h3>
+                            <p class="choose-card__desc">Offering IB, Cambridge, Finnish and other global curricula with
+                                a global learning environment.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================== CALL-TO-ACTION (CTA) ===================== -->
+        <section class="cta-section" data-animate="fade-up" aria-label="Appointment pre-scheduling invitation">
+            <div class="cta-left">
+                <div class="cta-content-wrap">
+                    <span class="cta-eyebrow" data-animate="slide-up">Exciting Opportunities for Parents!</span>
+                    <h2 class="cta-heading" data-animate="slide-up" data-delay="100">Pre-schedule Your<br>School
+                        Appointments</h2>
+                    <p class="cta-subtitle" data-animate="slide-up" data-delay="200">To Avoid Rush</p>
+
+                    <a href="#register" class="cta-btn" data-animate="slide-up" data-delay="300">
+                        <span class="cta-btn__icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M5 19L19 5M19 5H9M19 5V15" stroke="currentColor" stroke-width="2.5"
+                                    stroke-linecap="round" stroke-linejoin="round" fill="none" />
+                            </svg>
+                        </span>
+                        <span class="cta-btn__text">PRE-SCHEDULE NOW</span>
+                    </a>
+                </div>
+            </div>
+            <div class="cta-right">
+                <img src="assets/appointment_bg.png" alt="Parents and representatives meeting at exhibition"
+                    class="cta-img" loading="lazy">
+                <div class="cta-img-overlay"></div>
+            </div>
+        </section>
+
+        <!-- ===================== WHAT MAKES THIS EXHIBITION A MUST-VISIT ===================== -->
+<section class="exhibition-section">
+        <h2 class="title">What Makes This Exhibition a Must-Visit</h2>
+        
+        <div class="cards-wrapper">
+            <div class="cards-track">
+                
+                <div class="card">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    </div>
+                    <h3 class="card-title">Interact Directly with School Heads</h3>
+                    <p class="card-desc">Get answers straight from the experts</p>
+                </div>
+
+                <div class="card">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+                    </div>
+                    <h3 class="card-title">Compare Curriculum & Pedagogy</h3>
+                    <p class="card-desc">Understand the differences between CBSE, ICSE, IB, Cambridge, Finnish & more</p>
+                </div>
+
+                <div class="card">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <h3 class="card-title">Get Exclusive Fee Structures & Offers</h3>
+                    <p class="card-desc">Access transparent information and avail offers</p>
+                </div>
+
+                <div class="card">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="9" x2="15" y2="15"/><line x1="15" y1="9" x2="9" y2="15"/></svg>
+                    </div>
+                    <h3 class="card-title">Explore Schools Offerings</h3>
+                    <p class="card-desc">Preview infrastructure, co-curricular, teaching methodology and culture</p>
+                </div>
+
+                <div class="card">
+                    <div class="icon-box">
+                        <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3 class="card-title">On-the-spot Counseling</h3>
+                    <p class="card-desc">Save time with admissions application processing guidance.</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="curve-container">
+            <svg viewBox="0 0 1440 140" preserveAspectRatio="none">
+                <path class="curve-path" d="M0,0 Q720,130 1440,0 L1440,140 L0,140 Z"></path>
+            </svg>
+            
+            <div class="controls">
+                <button class="btn btn-left" aria-label="Previous">
+                    <svg viewBox="0 0 24 24"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+                </button>
+                <button class="btn btn-right" aria-label="Next">
+                    <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="footer-container">
+            <!-- Column 1: Logo -->
+            <div class="footer-col footer-col--logo">
+                <div class="footer-logo">
+                    <div class="footer-logo__topbar">22ND EDITION</div>
+                    <div class="footer-logo__body">
+                        <svg class="footer-logo__shield" viewBox="0 0 34 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M17 1L1 8V22C1 31.9 8.3 41.1 17 43.5C25.7 41.1 33 31.9 33 22V8L17 1Z" fill="#E22329" />
+                            <text x="17" y="29" text-anchor="middle" font-family="Poppins,sans-serif" font-weight="900" font-size="17" fill="white">K</text>
+                        </svg>
+                        <div class="footer-logo__words">
+                            <span class="footer-logo__premier">Premier</span>
+                            <span class="footer-logo__schools">Schools</span>
+                            <span class="footer-logo__exhibition">Exhibition</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 2: Corporate Office -->
+            <div class="footer-col">
+                <div class="footer-contact-item">
+                    <div class="footer-icon-box">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                        </svg>
+                    </div>
+                    <div class="footer-text-box">
+                        <h3>Corporate Office:</h3>
+                        <p>Suite B-5, Ballygunge Park Tower,</p>
+                        <p>67B Ballygunge Circular Road,</p>
+                        <p>Kolkata - 700019</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 3: Ahmedabad Office -->
+            <div class="footer-col">
+                <div class="footer-contact-item">
+                    <div class="footer-icon-box">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                            <circle cx="12" cy="10" r="3" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                        </svg>
+                    </div>
+                    <div class="footer-text-box">
+                        <h3>Ahmedabad Office:</h3>
+                        <p>12/AA, Swastik Chambers, Near CU</p>
+                        <p>Shah College, Ashram Road,</p>
+                        <p>Ahmedabad - 380009</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 4: Call us on -->
+            <div class="footer-col">
+                <div class="footer-contact-item">
+                    <div class="footer-icon-box">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </div>
+                    <div class="footer-text-box">
+                        <h3>Call us on</h3>
+                        <p><a href="tel:9674805912">9674805912</a></p>
+                        <p><a href="tel:9674585012">9674585012</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Column 5: Follow us on -->
+            <div class="footer-col footer-col--social">
+                <h3>Follow us on</h3>
+                <div class="footer-social-links">
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Instagram">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                        </svg>
+                    </a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Facebook">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                        </svg>
+                    </a>
+                    <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on YouTube">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"></path>
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Copyright Bar -->
+        <div class="copyright-bar">
+            <div class="copyright-container">
+                <p>Copyright &nbsp; 2025 | All rights reserved. Premier Schools Exhibition</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
